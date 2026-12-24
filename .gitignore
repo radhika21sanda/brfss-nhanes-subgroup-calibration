@@ -1,0 +1,16 @@
+# survey data are downloaded separately and never committed
+data/brfss/*
+data/nhanes/2017_2020/*
+data/nhanes/2021_2023/*
+data/processed/
+!data/**/.gitkeep
+# generated outputs
+results/
+*.npz
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# system
+.DS_Store
+Thumbs.db
